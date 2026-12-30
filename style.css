@@ -1,0 +1,168 @@
+/* Global Reset and Body Styling */
+body {
+    font-family: 'Inter', -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+    background-color: #a1fd00;
+    margin: 0;
+    padding: 0;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+    color: #1f2937;
+}
+
+/* Main Container Card */
+.container {
+    background: #fd9500;
+    width: 100%;
+    max-width: 600px;
+    padding: 2rem;
+    border-radius: 16px;
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.08);
+    box-sizing: border-box;
+    margin: 20px;
+}
+
+/* Page Title */
+h1 {
+    text-align: center;
+    font-size: 1.75rem;
+    font-weight: 700;
+    color: #111827;
+    margin-top: 0;
+    margin-bottom: 1.5rem;
+    letter-spacing: -0.5px;
+}
+
+/* The Main QR Reader Wrapper */
+#qr-code-reader {
+    border: 1px solid #e5e7eb !important;
+    border-radius: 12px !important;
+    overflow: hidden !important;
+    box-shadow: inset 0 2px 4px rgba(0, 0, 0, 0.02) !important;
+}
+
+/* Camera/Video Region */
+#qr-code-reader__scan_region {
+    background-color: #000000 !important;
+    display: flex !important;
+    justify-content: center !important;
+    align-items: center !important;
+    min-height: 250px !important;
+}
+
+/* Force video to be responsive and fit inside the container */
+#qr-code-reader__scan_region video {
+    width: 100% !important;
+    max-width: 100% !important;
+    height: auto !important;
+    object-fit: cover !important;
+    border-radius: 0 !important;
+}
+
+/* Control Dashboard (Bottom Section) */
+#qr-code-reader__dashboard {
+    background-color: #f8fafc !important;
+    border-top: 1px solid #e5e7eb !important;
+    padding: 1.5rem !important;
+}
+
+#qr-code-reader__dashboard_section {
+    padding: 0 !important;
+}
+
+/* Dropdown Menu (Camera Selector) */
+select.html5-qrcode-element {
+    appearance: none;
+    background-color: #ffffff !important;
+    border: 1px solid #d1d5db !important;
+    border-radius: 8px !important;
+    padding: 10px 36px 10px 16px !important;
+    font-size: 0.95rem !important;
+    color: #374151 !important;
+    cursor: pointer !important;
+    outline: none !important;
+    margin-bottom: 15px !important;
+    width: 100% !important;
+    max-width: 350px !important;
+    box-shadow: 0 1px 2px rgba(0, 0, 0, 0.05) !important;
+    background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' fill='none' viewBox='0 0 24 24' stroke='%236B7280'%3E%3Cpath stroke-linecap='round' stroke-linejoin='round' stroke-width='2' d='M19 9l-7 7-7-7'%3E%3C/path%3E%3C/svg%3E") !important;
+    background-repeat: no-repeat !important;
+    background-position: right 12px center !important;
+    background-size: 16px !important;
+    transition: all 0.2s ease !important;
+}
+
+select.html5-qrcode-element:focus {
+    border-color: #3b82f6 !important;
+    box-shadow: 0 0 0 3px rgba(59, 130, 246, 0.1) !important;
+}
+
+/* Primary Buttons (Start/Stop/Choose File) */
+button.html5-qrcode-element {
+    background-color: #3b82f6 !important;
+    color: #ffffff !important;
+    border: none !important;
+    border-radius: 8px !important;
+    padding: 10px 20px !important;
+    font-size: 0.95rem !important;
+    font-weight: 500 !important;
+    cursor: pointer !important;
+    transition: background-color 0.2s ease, transform 0.1s ease !important;
+    margin: 5px !important;
+    box-shadow: 0 2px 4px rgba(59, 130, 246, 0.3) !important;
+}
+
+button.html5-qrcode-element:hover {
+    background-color: #2563eb !important;
+}
+
+button.html5-qrcode-element:active {
+    transform: scale(0.97) !important;
+}
+
+/* File Upload Drag & Drop Area */
+#qr-code-reader__dashboard_section > div > div:nth-child(2) {
+    border: 2px dashed #cbd5e1 !important;
+    border-radius: 12px !important;
+    background-color: #ffffff !important;
+    padding: 20px !important;
+    margin-top: 15px !important;
+    transition: border-color 0.2s ease !important;
+}
+
+#qr-code-reader__dashboard_section > div > div:nth-child(2):hover {
+    border-color: #3b82f6 !important;
+}
+
+/* "Scan an Image File" / "Scan using camera directly" toggle link */
+#html5-qrcode-anchor-scan-type-change {
+    color: #3b82f6 !important;
+    text-decoration: none !important;
+    font-weight: 600 !important;
+    font-size: 0.95rem !important;
+    display: inline-block !important;
+    margin-top: 1rem !important;
+    transition: color 0.2s ease !important;
+}
+
+#html5-qrcode-anchor-scan-type-change:hover {
+    color: #1d4ed8 !important;
+    text-decoration: underline !important;
+}
+
+/* Permissions/Status Message */
+#qr-code-reader__header_message {
+    background-color: #fef3c7 !important;
+    color: #92400e !important;
+    border-top: none !important;
+    border-bottom: 1px solid #fde68a !important;
+    padding: 8px 12px !important;
+    font-size: 0.85rem !important;
+    font-weight: 500 !important;
+}
+
+/* Hide the default watermark/info icon to make it look native (Optional) */
+#qr-code-reader > div:first-child > img {
+    display: none !important;
+}
